@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111d35">
+  <meta name="description" content="An independent creative portfolio exploring visual identities, art direction and digital design.">
+  <title>Aayu Cafe — Independent design</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231663fa'/%3E%3Cpath fill='white' d='M28 10h10l-5 44H23z'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/display.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="brand.js"></script><script defer src="studies.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+<main>
+  <section class="opening" id="home" aria-label="Interactive packaging">
+    <div class="stage">
+      <div class="marquee" aria-hidden="true"><div>FRESH IDEAS ✦ <span data-name></span> ✦ FRESH IDEAS ✦ <span data-name></span> ✦ </div></div>
+      <div class="floor"></div><div class="shadow"></div>
+      <canvas class="fluid-layer" aria-hidden="true"></canvas>
+      <header class="hero-header"><a class="wordmark" href="#home" data-name>Aayu Cafe</a><a class="pill" href="#contact"><span data-fr="Contact">Contact me</span> <span aria-hidden="true">→</span></a></header>
+      <div class="message"><small>Freshly made for you</small><h1 data-fr="Des idées fraîches,<br>servies chaque jour.">Fresh ideas,<br>served daily.</h1></div>
+      <div class="scene" tabindex="0" role="group" aria-label="Interactive carton. Drag or use the left and right arrow keys to rotate.">
+        <div class="carton">
+          <div class="panel front"><canvas data-face="front" width="600" height="960"></canvas></div>
+          <div class="panel right"><canvas data-face="right" width="600" height="960"></canvas></div>
+          <div class="panel back"><canvas data-face="back" width="600" height="960"></canvas></div>
+          <div class="panel left"><canvas data-face="left" width="600" height="960"></canvas></div>
+          <div class="gable ga"></div><div class="gable gb"></div><div class="roof ra"></div><div class="roof rb"></div><div class="seal"></div><div class="bottom"></div><i class="spout"></i>
+        </div>
+      </div>
+      <span class="spin-hint" data-fr="Glissez pour tourner">Drag to spin</span>
+      <a class="scroll" href="#reel"><span data-fr="Défiler">Scroll</span><i></i></a>
+    </div>
+  </section>
+  <section class="reel-section" id="reel" aria-label="Portfolio showreel">
+    <div class="reel-stage">
+      <div class="reel-layout"><div class="reel-brand"><a href="#studio" class="wordmark" data-name>Aayu Cafe</a><a class="pill" href="#contact"><span data-fr="Contact">Contact me</span> →</a></div>
+      <div class="reel-frame">
+        <video id="film" muted playsinline loop preload="metadata" poster="images/house-blend.webp" aria-label="Aayu Cafe concept studies showreel"><source src="media/studio-reel.webm" type="video/webm"><source src="media/studio-reel.mp4" type="video/mp4"></video>
+        <div class="wall" aria-hidden="true"></div><div class="reel-info"><span id="timecode">00:00:00</span><div><button id="sound" type="button" aria-pressed="false" data-fr="Écouter le film">Watch with sound</button><button id="play" type="button" aria-label="Pause reel">Ⅱ</button></div></div>
+      </div>
+      <div class="reel-heading"><h2 data-fr="Un studio indépendant de design et de direction artistique">Independent design &amp; art direction</h2></div></div>
+    </div>
+  </section>
+  <nav class="dock" aria-label="Navigation"><a class="monogram" href="#home" aria-label="Aayu Cafe home">ac</a><a href="#studio"><b aria-hidden="true">⌂</b>Studio</a><a href="#work"><b aria-hidden="true">▦</b><span data-fr="Projets">Work</span></a><a href="#expertise"><b aria-hidden="true">✳</b>Expertise</a><a href="#contact"><b aria-hidden="true">✉</b>Contact</a><button id="theme" aria-label="Switch color theme">◐</button><button id="language" aria-label="Switch to French">FR</button></nav>
+  <section class="edition-index section" aria-labelledby="index-title"><h2 id="index-title" data-fr="Les éditions du studio">Studio editions</h2><div class="edition-links"></div></section>
+  <section class="about section" id="studio"><div class="eyebrow"><i></i>Aayu Cafe</div><div><h2 data-fr="Identité, image et design digital <em>sous un même toit.</em>">Identity, image and digital design <em>under one roof.</em></h2><p data-fr="Je travaille la forme, la typographie et le mouvement pour donner à chaque idée une identité qui lui est propre.">I work with form, type and motion to give each idea a visual language of its own.</p></div></section>
+  <section class="section" id="expertise"><h2 data-fr="Qu’avez-vous en tête ?">What do you have in mind?</h2><div id="services"></div></section>
+  <section class="word-cut" aria-label="Aayu Cafe"><div class="word-pin"><strong data-name>Aayu Cafe</strong></div></section>
+  <section class="work" id="work" aria-labelledby="work-title">
+    <div class="gallery-stage"><div class="gallery-head"><h2 id="work-title" data-fr="Projets choisis">Selected work</h2><a href="#after-work" data-fr="Après les projets ↓">Skip projects ↓</a></div>
+      <div class="gallery-window" tabindex="0" role="region" aria-label="Selected projects"><div id="projects"></div></div>
+      <div class="gallery-tools"><span id="counter">01 / 03</span><div class="gallery-meter"><i></i></div><span class="gallery-hint" data-fr="Défilez pour parcourir les projets">Scroll through the projects</span><div class="arrows"><button id="prev" aria-label="Previous project">←</button><button id="next" aria-label="Next project">→</button></div></div>
+    </div>
+  </section>
+  <section class="process" id="after-work"><div class="process-pin" id="process"><div class="method-heading"><h2 data-fr="Notre méthode de travail">How a project takes shape</h2><span data-fr="Défilez pour découvrir les étapes">Scroll to explore the steps</span></div><div id="steps" aria-label="Process steps"></div><div class="method-body"><div class="process-text"><small id="step-number"></small><h3 id="step-title"></h3><p id="step-copy"></p></div><div class="method-art" aria-hidden="true"><img src="images/house-blend.webp" alt=""><div class="method-patch"></div><div class="method-chip"></div><strong>Aa</strong></div></div></div></section>
+  <section class="section identity"><div class="eyebrow"><i></i><span data-fr="Fiche du studio">Studio profile</span></div><h2 data-name>Aayu Cafe</h2><dl><div><dt data-fr="Pratique">Practice</dt><dd data-fr="Design indépendant">Independent design</dd></div><div><dt data-fr="Disciplines">Disciplines</dt><dd data-fr="Identité, direction artistique, digital">Identity, art direction, digital</dd></div><div><dt>Contact</dt><dd><a class="profile-email" href="mailto:run2sagar@gmail.com">run2sagar@gmail.com</a></dd></div></dl></section>
+  <section class="letter-section" aria-label="Explore projects by letter"><div class="letter-image"></div><div class="letter-row"></div><p data-fr="Explorez les lettres pour retrouver les projets.">Explore the letters to discover the projects.</p></section>
+  <section class="faq section"><h2 data-fr="Questions fréquentes">A few questions</h2>
+    <details><summary data-fr="Que montrent les projets ?">What are the projects on this site?</summary><p data-fr="Trois études personnelles explorent le packaging, l’édition et la direction artistique. Chaque projet présente le concept, les choix graphiques et la palette.">Three independent concept studies explore packaging, editorial design and art direction. Each project opens to a closer look at the concept, type and palette.</p></details>
+    <details><summary data-fr="Comment proposer un projet ?">How do I start a conversation?</summary><p data-fr="Envoyez votre idée, ce que vous souhaitez créer et votre calendrier à l’adresse ci-dessous.">Email a few lines about the idea, what you want to make and your timing using the contact link below.</p></details>
+  </section>
+  <footer id="contact" class="section"><div class="eyebrow"><i></i>Contact</div><h2 data-fr="Qu’allons-nous créer ensemble ?">What shall we make together?</h2><a class="pill contact-action" href="mailto:run2sagar@gmail.com"><span>run2sagar@gmail.com</span> ↗</a><div class="footer-base"><a href="#home" class="wordmark" data-name>Aayu Cafe</a><a href="#home" data-fr="Haut de page ↑">Back to top ↑</a></div></footer>
+</main>
+</body>
+</html>
