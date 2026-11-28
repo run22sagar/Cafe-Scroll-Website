@@ -110,7 +110,7 @@ const cards = studies.map((study, i) => {
   article.className = "project";
   article.id = "project-" + study.image;
   const link = document.createElement("a");
-  link.href = "/work/" + study.image + "/";
+  link.href = "work/" + study.image + "/";
   link.className = "project-image";
   link.innerHTML = '<img loading="lazy" alt=""><span class="cat"></span><span class="case-arrow" aria-hidden="true">↗</span>';
   link.querySelector("img").src = src(study.image);
@@ -207,7 +207,7 @@ function localize(){
   $("#services").replaceChildren(...services.map(([title,copy],i)=>{
     const card=document.createElement("a");
     const project=studies[[0,1,2][i]];
-    card.href="/work/"+project.image+"/";
+    card.href="work/"+project.image+"/";
     card.innerHTML="<h3>"+title[lang]+"</h3><p>"+copy[lang]+"</p><span>"+project.title+" ↗</span>";
     return card;
   }));
